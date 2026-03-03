@@ -3,37 +3,62 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>프로필 - 목사님 성함</title>
-    <link rel="stylesheet" href="style.css">
+    <title>평안교회 - 사랑과 진리가 있는 공동체</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
 </head>
-<body>
-    <div class="container">
-        <header>
-            <img src="profile.jpg" alt="프로필 사진" class="profile-img">
-            <h1>홍길동 목사</h1>
-            <p class="subtitle">OO교회 담임목사</p>
-        </header>
+<body class="bg-gray-50 text-gray-800">
 
-        <section class="content">
-            <div class="card">
-                <h2>약력</h2>
-                <ul>
-                    <li>OO신학대학교 대학원 졸업</li>
-                    <li>前 OO교회 부목사</li>
-                    <li>現 OO교회 담임목사</li>
-                </ul>
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-blue-700">⛪ 평안교회</a>
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="#" class="hover:text-blue-600">교회소개</a>
+                <a href="#" class="hover:text-blue-600">예배안내</a>
+                <a href="#" class="hover:text-blue-600">말씀/찬양</a>
+                <a href="#" class="hover:text-blue-600">교회소식</a>
+                <a href="#" class="hover:text-blue-600">오시는길</a>
             </div>
+            <button class="md:hidden text-2xl"><i class="fas fa-bars"></i></button>
+        </div>
+    </nav>
 
-            <div class="card">
-                <h2>저서 및 사역</h2>
-                <p>다양한 저서와 사역 내용을 이곳에 적으세요.</p>
+    <header class="relative h-[500px] flex items-center justify-center text-white">
+        <div class="absolute inset-0 bg-black opacity-50"></div>
+        <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1438232992991-995b7058bbb3?auto=format&fit=crop&w=1600&q=80')] bg-cover bg-center"></div>
+        <div class="relative z-10 text-center px-4">
+            <h1 class="text-4xl md:text-6xl font-bold mb-4">하나님의 사랑이 가득한 곳</h1>
+            <p class="text-xl md:text-2xl mb-8">"수고하고 무거운 짐 진 자들아 다 내게로 오라"</p>
+            <a href="#" class="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-full text-lg transition">온라인 예배 참여하기</a>
+        </div>
+    </header>
+
+    <section class="py-16 container mx-auto px-6">
+        <h2 class="text-3xl font-bold text-center mb-12">예배 안내</h2>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-white p-8 rounded-xl shadow-sm border-t-4 border-blue-500 text-center">
+                <h3 class="text-xl font-bold mb-4">주일 대예배</h3>
+                <p class="text-gray-600">1부: 오전 09:00</p>
+                <p class="text-gray-600">2부: 오전 11:00</p>
             </div>
-        </section>
+            <div class="bg-white p-8 rounded-xl shadow-sm border-t-4 border-green-500 text-center">
+                <h3 class="text-xl font-bold mb-4">수요 기도회</h3>
+                <p class="text-gray-600">매주 수요일 오후 07:30</p>
+            </div>
+            <div class="bg-white p-8 rounded-xl shadow-sm border-t-4 border-orange-500 text-center">
+                <h3 class="text-xl font-bold mb-4">새벽 기도회</h3>
+                <p class="text-gray-600">월~금: 오전 05:30</p>
+            </div>
+        </div>
+    </section>
 
-        <footer>
-            <a href="mailto:email@address.com">이메일 보내기</a>
-            <a href="https://youtube.com/@yourchannel" target="_blank">유튜브 채널</a>
-        </footer>
-    </div>
+    <footer class="bg-gray-900 text-gray-400 py-12">
+        <div class="container mx-auto px-6 text-center">
+            <p class="mb-4 text-white font-bold">평안교회 (Peace Community Church)</p>
+            <p>서울특별시 행복구 희망로 123 | Tel: 02-123-4567</p>
+            <p class="mt-8 text-sm">&copy; 2026 Peace Community Church. All rights reserved.</p>
+        </div>
+    </footer>
+
 </body>
 </html>
